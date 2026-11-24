@@ -126,6 +126,11 @@ author_profile: true
 <li>Mahbub, M., Klein, R. J., Selvan, M. E., Yip, R., Henschke, C., Morales, P., Goethert, I., <b>Kotevska, O.</b>, Shekar, M. C., Wilkinson, S. R., McAllister, E., Aguayo, S. M., G&uuml;m&uuml;&scaron;, Z. H., Danciu, I., &amp; VA Million Veteran Program. (2025). <a href="https://arxiv.org/abs/2510.07477">HEMERA: A Human-Explainable Transformer Model for Estimating Lung Cancer Risk using GWAS Data.</a> <em>arXiv preprint</em>, submitted October 2025.</li>
 </ul>
 
+<b>2027</b>
+<ul class="pub-list">
+<li>Valli, M., <b>Kotevska, O.</b>, Costan, A., Cudennec, L., Antoniu, G., &amp; Tedeschi, C. (2027). When is It Worth Collaborating in Federated Learning? <em>19th International Conference on Agents and Artificial Intelligence (ICAART)</em> (accepted).</li>
+</ul>
+
 <b>2026</b>
 <ul class="pub-list">
 <li>Pramanik, V., Maliha, M., <b>Kotevska, O.</b>, Bastian, N. D., Jha, S., &amp; Jha, S. K. (2026). Harmless in Pieces, Harmful in Motion: Detecting Multi-Agent Jailbreaks. <em>NeurIPS 2026 &mdash; Conference on Neural Information Processing Systems</em>.</li>
