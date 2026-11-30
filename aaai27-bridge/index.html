@@ -4,21 +4,44 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Systems That Keep Changing — AAAI-27 Bridge</title>
-<meta name="description" content="AAAI-27 Bridge on Trust, Provenance, and Safety in Autonomous Science. Montreal, 2027.">
+<meta name="description" content="AAAI-27 Bridge on Trust, Provenance, and Safety in Autonomous Science. February 16, 2027, in Montreal.">
+<link rel="canonical" href="https://okotevska.github.io/aaai27-bridge/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Event",
+  "name": "Systems That Keep Changing: Trust, Provenance, and Safety in Autonomous Science",
+  "alternateName": "AAAI-27 Bridge Program",
+  "description": "A bridge program on trust, provenance, safety, and evidence in autonomous science.",
+  "startDate": "2027-02-16",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "location": {
+    "@type": "Place",
+    "name": "AAAI-27",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Montréal",
+      "addressCountry": "CA"
+    }
+  },
+  "url": "https://okotevska.github.io/aaai27-bridge/"
+}
+</script>
 <style>
   :root{
     --bg:#ffffff; --fg:#1a1a1a; --muted:#5a5f6b; --line:#e3e6ec;
-    --accent:#1f3864; --accent2:#2f5aa8; --chip:#eef2f8; --card:#f7f9fc;
+    --accent:#1f3864; --accent2:#2f5aa8; --chip:#eef2f8; --card:#f7f9fc; --button-text:#fff;
   }
   @media (prefers-color-scheme: dark){
     :root:not([data-theme="light"]){
       --bg:#0f1319; --fg:#e8eaed; --muted:#9aa2b1; --line:#262c38;
-      --accent:#9db8e8; --accent2:#7fa0d8; --chip:#1a212e; --card:#151b25;
+      --accent:#9db8e8; --accent2:#7fa0d8; --chip:#1a212e; --card:#151b25; --button-text:#0f1319;
     }
   }
   :root[data-theme="dark"]{
     --bg:#0f1319; --fg:#e8eaed; --muted:#9aa2b1; --line:#262c38;
-    --accent:#9db8e8; --accent2:#7fa0d8; --chip:#1a212e; --card:#151b25;
+    --accent:#9db8e8; --accent2:#7fa0d8; --chip:#1a212e; --card:#151b25; --button-text:#0f1319;
   }
   *{box-sizing:border-box}
   body{
@@ -48,6 +71,14 @@
     margin:28px 0 0; padding:12px 16px; border-left:3px solid var(--accent2);
     background:var(--card); border-radius:6px; font-size:14.5px; color:var(--muted);
   }
+  .notice a{font-weight:700}
+  .actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+  .button{
+    display:inline-block; padding:8px 14px; border:1px solid var(--accent2); border-radius:6px;
+    background:var(--accent2); color:var(--button-text); font-size:14px; font-weight:700;
+  }
+  .button:hover{border-bottom-color:var(--accent2); opacity:.9}
+  .button.secondary{background:transparent; color:var(--accent2)}
   main{padding:44px 0 24px}
   section{margin-bottom:40px}
   h2{
@@ -58,27 +89,29 @@
   .lead{font-size:17.5px}
   ul{margin:0 0 14px; padding-left:20px}
   li{margin-bottom:6px}
-  .people{list-style:none; padding:0; margin:0}
+  .people{list-style:none; padding:0; margin:0; display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:12px}
   .people li{
-    display:flex; flex-wrap:wrap; gap:4px 10px; align-items:baseline;
-    padding:10px 0; border-bottom:1px solid var(--line);
+    display:flex; align-items:center; gap:14px; padding:16px;
+    background:var(--card); border:1px solid var(--line); border-radius:8px;
   }
-  .people li:last-child{border-bottom:none}
-  .people .name{font-weight:600}
-  .people .aff{color:var(--muted); font-size:14.5px}
+  .people .portrait{
+    flex:none; width:72px; height:72px; border-radius:50%; object-fit:cover;
+    background:var(--chip);
+  }
+  .people .name{display:block; font-weight:600}
+  .people .aff{display:block; color:var(--muted); font-size:14.5px}
   .people .location{font-size:13px}
+  .people .photo-credit{display:block; font-size:12px}
   .affiliation-logos{
     display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:12px;
   }
   .affiliation-logo{
-    min-height:106px; display:flex; flex-direction:column; align-items:center; justify-content:center;
-    gap:8px; padding:14px; background:#fff; border:1px solid var(--line); border-radius:8px;
-    color:var(--fg); text-align:center; font-size:13px; font-weight:600; line-height:1.35;
+    min-height:106px; display:flex; align-items:center; justify-content:center;
+    padding:14px; background:#fff; border:1px solid var(--line); border-radius:8px;
   }
   .affiliation-logo:hover{border-color:var(--accent2)}
   .affiliation-logo img{display:block; max-width:100%; max-height:52px; width:auto; height:auto; object-fit:contain}
   .affiliation-logo.uf{background:#0021a5; border-color:#0021a5; color:#fff}
-  .affiliation-detail{display:block; font-size:12px; font-weight:400}
   .tag{
     font-size:11.5px; font-weight:600; color:var(--accent2); background:var(--chip);
     border-radius:4px; padding:1px 7px; letter-spacing:.02em;
@@ -92,8 +125,20 @@
   }
   footer a{color:var(--muted)}
   .tbd{opacity:.72; font-style:italic}
+  .submission-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:18px 0}
+  .submission-card{padding:14px 16px;background:var(--card);border:1px solid var(--line);border-radius:8px}
+  .submission-card b{display:block;margin-bottom:4px;color:var(--fg)}
+  .topics{columns:2;column-gap:32px}
+  .topics li{break-inside:avoid}
+  .date-table{width:100%;max-width:680px;border-collapse:collapse;margin:8px 0 18px}
+  .date-table th,.date-table td{padding:10px 12px 10px 0;border-bottom:1px solid var(--line);text-align:left}
+  .date-table th{width:45%;color:var(--muted);font-weight:400}
+  .date-table td:last-child{font-weight:600}
   @media(max-width:560px){
     .affiliation-logos{grid-template-columns:repeat(2,minmax(0,1fr))}
+    .submission-grid{grid-template-columns:1fr}
+    .topics{columns:1}
+    .people{grid-template-columns:1fr}
   }
 </style>
 </head>
@@ -105,12 +150,17 @@
       <span class="sub">Trust, Provenance, and Safety in Autonomous Science</span>
     </h1>
     <div class="meta">
-      <span class="chip">AAAI-27 &middot; Montreal</span>
+      <span class="chip">February 16, 2027 &middot; AAAI-27 &middot; Montreal</span>
       <span class="chip">One-day program</span>
       <span class="chip">In person</span>
     </div>
-    <p class="notice">This site is a placeholder under construction. The call for participation, submission link,
-      schedule, and speaker slate will be posted here. Last updated November 2026.</p>
+    <p class="notice"><b>OpenReview setup is awaiting approval.</b> The submission link and bridge-specific
+      deadlines will be posted here when confirmed. Prepare your contribution using the
+      <a href="https://aaai.org/authorkit27/">AAAI-27 author kit</a>.</p>
+    <div class="actions">
+      <a class="button" href="#call">Read the call</a>
+      <a class="button secondary" href="#dates">View dates</a>
+    </div>
   </div>
 </header>
 
@@ -130,6 +180,8 @@
       physical decisions. This bridge brings them into the same room around one question &mdash; what must be
       true, and what must be recorded, before an autonomous agent is permitted to act on a scientific instrument,
       and how does that change as the agent, the facility, and the threat landscape keep changing?</p>
+    <p>The bridge welcomes AI researchers and practitioners alongside experimental scientists, instrument
+      staff, and facility operators. Students and early-career researchers are encouraged to participate.</p>
   </section>
 
   <section>
@@ -142,66 +194,124 @@
   </section>
 
   <section>
-    <h2>Format</h2>
-    <p>A one-day program combining education, collaboration, and outreach, held in person at AAAI-27.
-      The morning introduces each community to the other through paired tutorials, an invited keynote, and
-      lightning talks; the afternoon turns to contributed talks, a panel &mdash; <em>&ldquo;What would it take to
-      let an agent run your instrument?&rdquo;</em> &mdash; and breakout groups mapped to the five open questions;
-      the closing session synthesizes a draft community roadmap.</p>
+    <h2>Program</h2>
+    <p>The planned one-day program combines education, collaboration, and outreach in person at AAAI-27.
+      Detailed timing and speakers will be announced.</p>
+    <ul>
+      <li><b>Morning:</b> introductory framing, paired tutorials, an invited keynote, and lightning talks.</li>
+      <li><b>Afternoon:</b> an invited keynote, contributed talks and posters, a panel on letting an agent
+        run an instrument, and breakout discussions around the five open questions.</li>
+      <li><b>Closing:</b> a plenary report-back and synthesis toward a draft community roadmap.</li>
+    </ul>
+    <p>Bridge registration is required to participate. The
+      <a href="https://aaai.org/conference/aaai/aaai-27/bridge-program-list/#bp13">AAAI bridge listing</a>
+      describes the planned attendance and invitation process.</p>
   </section>
 
-  <section>
+  <section id="call">
     <h2>Call for Participation</h2>
-    <p>We solicit non-archival contributions in AAAI-27 two-column format (references excluded from page limits):</p>
-    <ul>
-      <li>Full papers (up to 8 pages)</li>
-      <li>Short papers (up to 4 pages) &mdash; work in progress, negative results</li>
-      <li>Position and blue-sky papers (2&ndash;4 pages)</li>
-      <li>Extended abstracts (up to 2 pages), including previously published work, for posters</li>
-      <li>Challenge-problem proposals (1&ndash;2 pages)</li>
-      <li>Experience reports (2&ndash;4 pages) from facility staff and practitioners</li>
+    <p>We invite researchers and practitioners to submit non-archival work that advances trust, provenance,
+      safety, and evidence in autonomous scientific systems. Contributions should use the
+      <a href="https://aaai.org/authorkit27/">AAAI-27 two-column format</a>.</p>
+    <div class="submission-grid">
+      <div class="submission-card"><b>Full papers</b>Up to 8 pages.</div>
+      <div class="submission-card"><b>Short papers</b>Up to 4 pages, including work in progress and negative results.</div>
+      <div class="submission-card"><b>Position and blue-sky papers</b>2&ndash;4 pages.</div>
+      <div class="submission-card"><b>Extended abstracts</b>Up to 2 pages, including previously published work, for posters.</div>
+      <div class="submission-card"><b>Challenge-problem proposals</b>1&ndash;2 pages.</div>
+      <div class="submission-card"><b>Experience reports</b>2&ndash;4 pages, from facility staff and practitioners.</div>
+    </div>
+    <h3>Topics</h3>
+    <ul class="topics">
+      <li>Provenance and defensible autonomous results</li>
+      <li>Safety envelopes for physical experiments</li>
+      <li>Privacy-preserving and federated evidence</li>
+      <li>Continuous assurance as systems change</li>
+      <li>Attack surfaces in autonomous laboratories</li>
+      <li>Human oversight and facility operations</li>
+      <li>Negative results and incident reports</li>
+      <li>Challenge problems and practitioner experience reports</li>
     </ul>
-    <p class="tbd">Submission site (OpenReview) and deadlines: to be announced.</p>
+    <h3>Submission guidelines</h3>
+    <ul>
+      <li>Submissions are non-archival and will not appear in the AAAI-27 proceedings.</li>
+      <li>Page limits exclude references.</li>
+      <li>Bridge registration is required for participation; see the <a href="https://aaai.org/conference/aaai/aaai-27/bridge-program/">AAAI-27 Bridge Program</a>.</li>
+      <li>New OpenReview profiles without an institutional email address may require extra approval time; create a profile early.</li>
+      <li>All participants are expected to follow the <a href="https://aaai.org/aaai-conferences-and-symposia/aaai-code-of-conduct-for-conferences-and-events/">AAAI Code of Conduct</a>.</li>
+    </ul>
+    <p class="tbd"><b>OpenReview submission link and formal deadlines:</b> to be announced.</p>
+  </section>
+
+  <section id="dates">
+    <h2>Dates and Program</h2>
+    <p>Bridge-specific submission and notification dates will be confirmed. For planning, AAAI lists
+      December 1, 2026 (Anywhere on Earth, UTC&minus;12) for bridge submissions and December 13, 2026
+      for notifications; individual bridges may set different dates. See the
+      <a href="https://aaai.org/conference/aaai/aaai-27/bridge-program/">AAAI-27 Bridge Program timetable</a>.</p>
+    <table class="date-table">
+      <tbody>
+        <tr><th scope="row">Bridge date</th><td>February 16, 2027</td></tr>
+        <tr><th scope="row">Submission deadline</th><td class="tbd">To be announced</td></tr>
+        <tr><th scope="row">Notification</th><td class="tbd">To be announced</td></tr>
+        <tr><th scope="row">Format</th><td>One-day program, in person</td></tr>
+      </tbody>
+    </table>
   </section>
 
   <section>
     <h2>Organizing Committee</h2>
     <ul class="people">
-      <li><span class="name">Olivera Kotevska</span> <span class="aff">Oak Ridge National Laboratory <span class="location">(Oak Ridge, TN, USA)</span></span> <span class="tag">Contact</span></li>
-      <li><span class="name">Sumit Kumar Jha</span> <span class="aff">University of Florida <span class="location">(Gainesville, FL, USA)</span></span></li>
-      <li><span class="name"><a href="https://www.lancaster.ac.uk/lira/people/plamen-angelov">Plamen Angelov</a></span> <span class="aff">Lancaster University <span class="location">(Lancaster, United Kingdom)</span></span></li>
-      <li><span class="name">Philippe Schwaller</span> <span class="aff">Swiss Federal Institute of Technology Lausanne <span class="location">(Lausanne, Switzerland)</span></span></li>
-      <li><span class="name">A. Gilad Kusne</span> <span class="aff">University of Maryland <span class="location">(College Park, MD, USA)</span> &amp; NIST <span class="location">(Gaithersburg, MD, USA)</span></span></li>
+      <li>
+        <img class="portrait" src="../images/Ole_new.jpeg" alt="" loading="lazy">
+        <div><a class="name" href="https://okotevska.github.io/">Olivera Kotevska</a>
+          <span class="aff">Oak Ridge National Laboratory <span class="location">(Oak Ridge, TN, USA)</span></span>
+          <span class="tag">Contact</span></div>
+      </li>
+      <li>
+        <img class="portrait" src="photos/sumit-jha.jpg" alt="" loading="lazy">
+        <div><a class="name" href="https://formalmethods.ai/">Sumit Kumar Jha</a>
+          <span class="aff">University of Florida <span class="location">(Gainesville, FL, USA)</span></span></div>
+      </li>
+      <li>
+        <img class="portrait" src="photos/plamen-angelov.jpg" alt="" loading="lazy">
+        <div><a class="name" href="https://www.lancaster.ac.uk/lira/people/plamen-angelov">Plamen Angelov</a>
+          <span class="aff">Lancaster University <span class="location">(Lancaster, United Kingdom)</span></span></div>
+      </li>
+      <li>
+        <img class="portrait" src="photos/philippe-schwaller.jpg" alt="" loading="lazy">
+        <div><a class="name" href="https://people.epfl.ch/philippe.schwaller?lang=en">Philippe Schwaller</a>
+          <span class="aff">Swiss Federal Institute of Technology Lausanne <span class="location">(Lausanne, Switzerland)</span></span></div>
+      </li>
+      <li>
+        <img class="portrait" src="photos/gilad-kusne.jpg" alt="" loading="lazy">
+        <div><a class="name" href="https://www.nist.gov/people/aaron-gilad-kusne">A. Gilad Kusne</a>
+          <span class="aff">University of Maryland <span class="location">(College Park, MD, USA)</span> &amp; NIST <span class="location">(Gaithersburg, MD, USA)</span></span>
+          <a class="photo-credit" href="https://www.nist.gov/image/gilad-kusne-photo-2020">Photo: NIST</a></div>
+      </li>
     </ul>
   </section>
 
   <section>
     <h2>Affiliations &amp; Program Connections</h2>
-    <p>Institutional affiliations and program connections represented by the organizers.</p>
     <div class="affiliation-logos">
       <a class="affiliation-logo" href="https://www.ornl.gov/">
-        <img src="logos/ornl.svg" alt="">
-        <span>Oak Ridge National Laboratory</span>
+        <img src="logos/ornl.svg" alt="Oak Ridge National Laboratory">
       </a>
       <a class="affiliation-logo uf" href="https://www.ufl.edu/">
-        <img src="logos/university-of-florida.png" alt="">
-        <span>University of Florida</span>
+        <img src="logos/university-of-florida.png" alt="University of Florida">
       </a>
       <a class="affiliation-logo" href="https://www.umd.edu/">
-        <img src="logos/university-of-maryland.webp" alt="">
-        <span>University of Maryland</span>
+        <img src="logos/university-of-maryland.webp" alt="University of Maryland">
       </a>
       <a class="affiliation-logo" href="https://www.epfl.ch/">
-        <img src="logos/epfl.png" alt="">
-        <span>EPFL<span class="affiliation-detail">Swiss Federal Institute of Technology Lausanne</span></span>
+        <img src="logos/epfl.png" alt="EPFL">
       </a>
       <a class="affiliation-logo" href="https://ellis.eu/research/programs/human-centric-machine-learning">
-        <img src="logos/ellis.png" alt="">
-        <span>ELLIS<span class="affiliation-detail">Human-centric Machine Learning</span></span>
+        <img src="logos/ellis.png" alt="ELLIS">
       </a>
       <a class="affiliation-logo" href="https://www.lancaster.ac.uk/lira/people/plamen-angelov">
-        <img src="logos/lancaster-university.png" alt="">
-        <span>Lancaster University<span class="affiliation-detail">LIRA</span></span>
+        <img src="logos/lancaster-university.png" alt="Lancaster University">
       </a>
     </div>
   </section>
@@ -215,7 +325,7 @@
 
 <footer>
   <div class="wrap">
-    <p>AAAI-27 Bridge Program &middot; Systems That Keep Changing: Trust, Provenance, and Safety in Autonomous Science &middot; Montreal, 2027.</p>
+    <p>February 16, 2027 &middot; AAAI-27 Bridge Program &middot; Systems That Keep Changing: Trust, Provenance, and Safety in Autonomous Science &middot; Montreal.</p>
   </div>
 </footer>
 </body>
