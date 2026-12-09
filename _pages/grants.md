@@ -142,7 +142,7 @@ author_profile: true
 <div class="funding-entry">
   <div class="funding-date">2026&#8211;2028</div>
   <div class="funding-body">
-    <span class="funding-title">Safe and Secure Agentic Closed-Loop Physicochemical Materials Process Optimization</span> &nbsp; <span class="funding-amount">$1,300,000</span><br>
+    <span class="funding-title">Safe and Secure Agentic Closed-Loop Physicochemical Materials Process Optimization</span> &nbsp; <span class="funding-amount">$1,200,000</span><br>
     <span class="funding-role">Co-Principal Investigator, Safe &amp; Secure Lead</span> &#8212; ORNL LDRD<br>
     <span class="funding-outcome">Deliverable: Safety and security architecture for closed-loop agentic systems driving autonomous materials synthesis and process optimization.</span>
   </div>
