@@ -71,11 +71,21 @@ author_profile: true
 </style>
 
 <p class="page-tagline">Peer-reviewed articles, conference papers, book chapters, and reports spanning privacy-preserving machine learning, federated learning, differential privacy, and AI security and safety.</p>
-<p><b>TOTAL PUBLICATIONS: 84</b> &nbsp;|&nbsp; <a href="https://scholar.google.com/citations?user=8kdeBSEAAAAJ&hl=en">Google Scholar</a></p>
+<p><b>TOTAL PUBLICATIONS: 86</b> &nbsp;|&nbsp; <a href="https://scholar.google.com/citations?user=8kdeBSEAAAAJ&hl=en">Google Scholar</a></p>
 
 <div class="pub-section-heading">Selected Publications</div>
 <p style="font-size:0.88em; color:#555; margin-top:-0.4em; margin-bottom:0.8em;">Selected recent work at top-tier venues. The complete record follows below.</p>
 
+<div class="pub-card">
+  <div class="pub-card-venue">ICLR 2027</div>
+  <div class="pub-card-title">LegoMark: Efficient and Traceable Black-Box Watermarks for Federated Fine-Tuning</div>
+  <div class="pub-card-authors">Xu, J., Hu, R., Zhang, Z., &amp; <b>Kotevska, O.</b></div>
+</div>
+<div class="pub-card">
+  <div class="pub-card-venue">ICLR 2027</div>
+  <div class="pub-card-title">Self-Evolving Private Evolution for Differentially Private Synthetic Text Generation</div>
+  <div class="pub-card-authors">Tran, T., Lin, Z., <b>Kotevska, O.</b>, &amp; Xiong, L.</div>
+</div>
 <div class="pub-card">
   <div class="pub-card-venue">CVPR 2026</div> <span class="pub-tag-award">Highlight</span>
   <div class="pub-card-title"><a href="https://sumitkumarjha.com/publications/168_2026_Selective_Amnesia.pdf">Selective Amnesia using Contrastive Subnet Erasure for Class Level Unlearning in Vision Models</a></div>
@@ -128,6 +138,8 @@ author_profile: true
 
 <b>2027</b>
 <ul class="pub-list">
+<li>Xu, J., Hu, R., Zhang, Z., &amp; <b>Kotevska, O.</b> (2027). LegoMark: Efficient and Traceable Black-Box Watermarks for Federated Fine-Tuning. <em>ICLR 2027 &mdash; International Conference on Learning Representations</em> (accepted).</li>
+<li>Tran, T., Lin, Z., <b>Kotevska, O.</b>, &amp; Xiong, L. (2027). Self-Evolving Private Evolution for Differentially Private Synthetic Text Generation. <em>ICLR 2027 &mdash; International Conference on Learning Representations</em> (accepted).</li>
 <li>Valli, M., <b>Kotevska, O.</b>, Costan, A., Cudennec, L., Antoniu, G., &amp; Tedeschi, C. (2027). When is It Worth Collaborating in Federated Learning? <em>19th International Conference on Agents and Artificial Intelligence (ICAART)</em> (accepted).</li>
 </ul>
 
