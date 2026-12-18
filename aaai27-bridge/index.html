@@ -130,6 +130,14 @@
   .submission-card b{display:block;margin-bottom:4px;color:var(--fg)}
   .topics{columns:2;column-gap:32px}
   .topics li{break-inside:avoid}
+  .schedule{width:100%;border-collapse:collapse;margin:8px 0 18px}
+  .schedule th,.schedule td{padding:10px 12px 10px 0;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+  .schedule thead th{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);font-weight:700}
+  .schedule tbody th{width:132px;white-space:nowrap;color:var(--muted);font-weight:400;font-variant-numeric:tabular-nums}
+  .schedule .aff{color:var(--muted);font-size:14.5px}
+  .schedule .talk-title{display:block;font-size:14.5px}
+  .schedule .break td{color:var(--muted)}
+  .people.speakers li{padding:12px 16px}
   .date-table{width:100%;max-width:680px;border-collapse:collapse;margin:8px 0 18px}
   .date-table th,.date-table td{padding:10px 12px 10px 0;border-bottom:1px solid var(--line);text-align:left}
   .date-table th{width:45%;color:var(--muted);font-weight:400}
@@ -154,13 +162,13 @@
       <span class="chip">One-day program</span>
       <span class="chip">In person</span>
     </div>
-    <p class="notice"><b>Submit your contribution through the
-      <a href="https://openreview.net/group?id=AAAI.org/2027/Bridge/STEPS&amp;referrer=%5BHomepage%5D(%2F)#tab-recent-activity">OpenReview submission page</a>.</b>
-      Prepare your contribution using the
-      <a href="https://aaai.org/authorkit27/">AAAI-27 author kit</a>.</p>
+    <p class="notice"><b>Submissions are closed.</b>
+      The submission deadline was December 7, 2026. Thank you to everyone who submitted.
+      To attend, register for the bridge through
+      <a href="https://aaai.org/conference/aaai/aaai-27/bridge-program/">AAAI-27</a>.</p>
     <div class="actions">
-      <a class="button" href="#call">Read the call</a>
-      <a class="button" href="https://openreview.net/group?id=AAAI.org/2027/Bridge/STEPS&amp;referrer=%5BHomepage%5D(%2F)#tab-recent-activity">Submit via OpenReview</a>
+      <a class="button" href="#program">View the program</a>
+      <a class="button secondary" href="#call">Read the call</a>
       <a class="button secondary" href="#dates">View dates</a>
     </div>
   </div>
@@ -195,25 +203,59 @@
     <div class="q"><b>Q5.</b> What is the attack surface of an autonomous laboratory?</div>
   </section>
 
-  <section>
+  <section id="program">
     <h2>Program</h2>
-    <p>The planned one-day program combines education, collaboration, and outreach in person at AAAI-27.
-      Detailed timing and speakers will be announced.</p>
-    <ul>
-      <li><b>Morning:</b> introductory framing, paired tutorials, an invited keynote, and lightning talks.</li>
-      <li><b>Afternoon:</b> an invited keynote, contributed talks and posters, a panel on letting an agent
-        run an instrument, and breakout discussions around the five open questions.</li>
-      <li><b>Closing:</b> a plenary report-back and synthesis toward a draft community roadmap.</li>
-    </ul>
+    <p><b>Tentative program.</b> The bridge runs from 9:00 AM to 4:35 PM on February 16, 2027, in person at
+      AAAI-27, followed by a poster session until 5:00 PM. Speaker order, timing, and talk titles may change.</p>
+    <table class="schedule">
+      <thead><tr><th scope="col">Time</th><th scope="col">Session</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">9:00&ndash;9:15</th><td><b>Opening remarks</b></td></tr>
+        <tr><th scope="row">9:15&ndash;9:40</th><td><b>Anirban Roy</b> <span class="aff">(SRI International)</span><span class="talk-title tbd">Title to be announced</span></td></tr>
+        <tr><th scope="row">9:40&ndash;10:05</th><td><b>Jeffrey Lee</b> <span class="aff">(RAND Corporation)</span><span class="talk-title">&ldquo;Biosecurity Evaluations of AI Agents&rdquo; <span class="tbd">(tentative title)</span></span></td></tr>
+        <tr><th scope="row">10:05&ndash;10:30</th><td><b>Nathan Hodas</b> <span class="aff">(Pacific Northwest National Laboratory)</span><span class="talk-title tbd">Title to be announced</span></td></tr>
+        <tr class="break"><th scope="row">10:30&ndash;10:45</th><td>Coffee break</td></tr>
+        <tr><th scope="row">10:45&ndash;11:10</th><td><b>Golnoosh Farnadi</b> <span class="aff">(McGill University &amp; Mila &ndash; Quebec AI Institute)</span><span class="talk-title tbd">Title to be announced</span></td></tr>
+        <tr><th scope="row">11:10&ndash;11:35</th><td><b>Spandana Gella</b> <span class="aff">(ServiceNow, McGill University &amp; Mila &ndash; Quebec AI Institute)</span><span class="talk-title tbd">Title to be announced</span></td></tr>
+        <tr><th scope="row">11:35&ndash;12:00</th><td><b>Chaitanya Baru</b> <span class="aff">(U.S. National Science Foundation)</span><span class="talk-title tbd">Title to be announced</span></td></tr>
+        <tr><th scope="row">12:00&ndash;12:35</th><td><b>Contributed talks</b><span class="talk-title">Three talks selected from the submissions</span></td></tr>
+        <tr class="break"><th scope="row">12:35&ndash;1:35</th><td>Lunch</td></tr>
+        <tr><th scope="row">1:35&ndash;2:00</th><td><b>Sterling Baird</b> <span class="aff">(Brigham Young University)</span><span class="talk-title tbd">Title to be announced</span></td></tr>
+        <tr><th scope="row">2:00&ndash;2:25</th><td><b>Arvind Ramanathan</b> <span class="aff">(Argonne National Laboratory)</span><span class="talk-title tbd">Title to be announced</span></td></tr>
+        <tr><th scope="row">2:25&ndash;2:50</th><td><b>David Elbert</b> <span class="aff">(Johns Hopkins University)</span><span class="talk-title tbd">Title to be announced</span></td></tr>
+        <tr><th scope="row">2:50&ndash;3:15</th><td><b><span class="tbd">Speaker to be confirmed</span></b> <span class="aff">(National Institute of Standards and Technology)</span><span class="talk-title tbd">Title to be announced</span></td></tr>
+        <tr class="break"><th scope="row">3:15&ndash;3:30</th><td>Coffee break</td></tr>
+        <tr><th scope="row">3:30&ndash;4:30</th><td><b>Panel</b></td></tr>
+        <tr><th scope="row">4:30&ndash;4:35</th><td><b>Closing remarks</b></td></tr>
+        <tr><th scope="row">4:35&ndash;5:00</th><td><b>Poster session</b></td></tr>
+      </tbody>
+    </table>
     <p>Bridge registration is required to participate. The
       <a href="https://aaai.org/conference/aaai/aaai-27/bridge-program-list/#bp13">AAAI bridge listing</a>
       describes the planned attendance and invitation process.</p>
   </section>
 
+  <section id="speakers">
+    <h2>Invited Speakers</h2>
+    <ul class="people speakers">
+      <li><div><span class="name">Anirban Roy</span><span class="aff">SRI International</span></div></li>
+      <li><div><span class="name">Jeffrey Lee</span><span class="aff">RAND Corporation</span></div></li>
+      <li><div><span class="name">Nathan Hodas</span><span class="aff">Pacific Northwest National Laboratory</span></div></li>
+      <li><div><span class="name">Golnoosh Farnadi</span><span class="aff">McGill University &amp; Mila &ndash; Quebec AI Institute</span></div></li>
+      <li><div><span class="name">Spandana Gella</span><span class="aff">ServiceNow, McGill University &amp; Mila &ndash; Quebec AI Institute</span></div></li>
+      <li><div><span class="name">Chaitanya Baru</span><span class="aff">U.S. National Science Foundation</span></div></li>
+      <li><div><span class="name">Sterling Baird</span><span class="aff">Brigham Young University</span></div></li>
+      <li><div><span class="name">Arvind Ramanathan</span><span class="aff">Argonne National Laboratory</span></div></li>
+      <li><div><span class="name">David Elbert</span><span class="aff">Johns Hopkins University</span></div></li>
+      <li><div><span class="name"><span class="tbd">To be confirmed</span></span><span class="aff">National Institute of Standards and Technology</span></div></li>
+    </ul>
+  </section>
+
   <section id="call">
     <h2>Call for Participation</h2>
-    <p>We invite researchers and practitioners to submit non-archival work that advances trust, provenance,
-      safety, and evidence in autonomous scientific systems. Contributions should use the
+    <p><b>The call is closed.</b> It is kept here for reference.</p>
+    <p>We invited researchers and practitioners to submit non-archival work that advances trust, provenance,
+      safety, and evidence in autonomous scientific systems, in the
       <a href="https://aaai.org/authorkit27/">AAAI-27 two-column format</a>.</p>
     <div class="submission-grid">
       <div class="submission-card"><b>Full papers</b>Up to 8 pages.</div>
@@ -234,25 +276,23 @@
       <li>Negative results and incident reports</li>
       <li>Challenge problems and practitioner experience reports</li>
     </ul>
-    <h3>Submission guidelines</h3>
+    <h3>Participation</h3>
     <ul>
-      <li>Submissions are non-archival and will not appear in the AAAI-27 proceedings.</li>
-      <li>Page limits exclude references.</li>
+      <li>Contributions are non-archival and will not appear in the AAAI-27 proceedings.</li>
       <li>Bridge registration is required for participation; see the <a href="https://aaai.org/conference/aaai/aaai-27/bridge-program/">AAAI-27 Bridge Program</a>.</li>
-      <li>New OpenReview profiles without an institutional email address may require extra approval time; create a profile early.</li>
       <li>All participants are expected to follow the <a href="https://aaai.org/aaai-conferences-and-symposia/aaai-code-of-conduct-for-conferences-and-events/">AAAI Code of Conduct</a>.</li>
     </ul>
   </section>
 
   <section id="dates">
     <h2>Dates and Program</h2>
-    <p>The submission deadline is December 7, 2026 at 12:00:00 AM. The notification date is December 13, 2026.
+    <p>Submissions closed on December 7, 2026. The notification date was December 13, 2026.
       See the
       <a href="https://aaai.org/conference/aaai/aaai-27/bridge-program/">AAAI-27 Bridge Program timetable</a>.</p>
     <table class="date-table">
       <tbody>
         <tr><th scope="row">Bridge date</th><td>February 16, 2027</td></tr>
-        <tr><th scope="row">Submission deadline</th><td>December 7, 2026 at 12:00:00 AM</td></tr>
+        <tr><th scope="row">Submission deadline</th><td>December 7, 2026 (closed)</td></tr>
         <tr><th scope="row">Notification</th><td>December 13, 2026</td></tr>
         <tr><th scope="row">Format</th><td>One-day program, in person</td></tr>
       </tbody>
@@ -287,7 +327,7 @@
       <li>
         <img class="portrait" src="photos/gilad-kusne.jpg" alt="" loading="lazy">
         <div><a class="name" href="https://www.nist.gov/people/aaron-gilad-kusne">A. Gilad Kusne</a>
-          <span class="aff">University of Maryland <span class="location">(College Park, MD, USA)</span> &amp; NIST <span class="location">(Gaithersburg, MD, USA)</span></span>
+          <span class="aff">University of Maryland <span class="location">(College Park, MD, USA)</span> &amp; National Institute of Standards and Technology <span class="location">(Gaithersburg, MD, USA)</span></span>
           <a class="photo-credit" href="https://www.nist.gov/image/gilad-kusne-photo-2020">Photo: NIST</a></div>
       </li>
     </ul>
