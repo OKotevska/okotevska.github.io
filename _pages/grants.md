@@ -37,7 +37,7 @@ author_profile: true
 </style>
 
 <p class="page-tagline">Competitively funded programs across U.S. agencies and private sector.</p>
-<p class="funding-summary"><b>TOTAL AWARDS: 17</b> &nbsp;|&nbsp; <b>GROSS FUNDING: ~$58.9M</b></p>
+<p class="funding-summary"><b>TOTAL AWARDS: 17</b> &nbsp;|&nbsp; <b>GROSS FUNDING: ~$59.9M</b> &nbsp;|&nbsp; <b>COMPUTING ALLOCATIONS: 1</b></p>
 
 <div class="funding-agency">
 <div class="funding-agency-title">U.S. Department of Energy (DOE)</div>
@@ -142,7 +142,7 @@ author_profile: true
 <div class="funding-entry">
   <div class="funding-date">2026&#8211;2028</div>
   <div class="funding-body">
-    <span class="funding-title">Safe and Secure Agentic Closed-Loop Physicochemical Materials Process Optimization</span> &nbsp; <span class="funding-amount">$1,200,000</span><br>
+    <span class="funding-title">Safe and Secure Agentic Closed-Loop Physicochemical Materials Process Optimization</span> &nbsp; <span class="funding-amount">$2,400,000</span><br>
     <span class="funding-role">Co-Principal Investigator, Safe &amp; Secure Lead</span> &#8212; ORNL LDRD<br>
     <span class="funding-outcome">Deliverable: Safety and security architecture for closed-loop agentic systems driving autonomous materials synthesis and process optimization.</span>
   </div>
@@ -199,6 +199,18 @@ author_profile: true
     <span class="funding-title">Privacy Challenges in Low-Shot Learning for GeoAI Applications</span> &nbsp; <span class="funding-amount">$900,000</span><br>
     <span class="funding-role">Co-Principal Investigator</span> &#8212; ORNL LDRD<br>
     <span class="funding-outcome">Outcome: Analysis of privacy risks in low-shot geospatial AI and mitigation strategies for sensitive geographic data use cases.</span>
+  </div>
+</div>
+</div>
+
+<div class="funding-agency">
+<div class="funding-agency-title">Computing Allocations</div>
+
+<div class="funding-entry">
+  <div class="funding-date">2026&#8211;2027</div>
+  <div class="funding-body">
+    <span class="funding-title">SUMMIT &#8212; Secure Unified Multi-institutional Model training with Integrated Privacy</span> &nbsp; <span class="funding-amount">15,000 node-hours</span><br>
+    <span class="funding-role">Principal Investigator</span> &#8212; Frontier allocation, Oak Ridge Leadership Computing Facility (OLCF)
   </div>
 </div>
 </div>
